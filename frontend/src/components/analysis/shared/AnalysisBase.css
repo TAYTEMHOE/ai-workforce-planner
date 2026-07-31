@@ -1,0 +1,143 @@
+.analysis-page {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #111827;
+}
+
+.analysis-tabs {
+  display: inline-flex;
+  width: fit-content;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background: #f8fafc;
+  box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgb(15 23 42 / 0.06);
+  gap: 3px;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+
+.analysis-tab-button {
+  min-height: 36px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #475569;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 0 16px;
+  transition:
+    background 160ms ease,
+    box-shadow 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.analysis-tab-button:hover {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.analysis-tab-button.active {
+  background: #2563eb;
+  box-shadow: 0 8px 18px rgb(37 99 235 / 0.24);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.analysis-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.analysis-header h1 {
+  margin: 0;
+}
+
+.analysis-eyebrow {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.analysis-header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.analysis-header-meta span {
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 10px;
+}
+
+.analysis-error {
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background: #fff1f2;
+  color: #991b1b;
+  padding: 12px;
+}
+
+.analysis-empty-state {
+  max-width: 560px;
+  border: 1px dashed #bfd0e8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  padding: 30px;
+}
+
+.analysis-empty-state svg {
+  width: 32px;
+  height: 32px;
+  color: #3b5bff;
+}
+
+.analysis-empty-state h2 {
+  margin: 18px 0 0;
+  color: #071327;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.analysis-empty-state p {
+  max-width: 440px;
+  margin: 12px 0 0;
+  color: #41516a;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.analysis-empty-state-button {
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 18px;
+  min-height: 40px;
+  padding: 10px 14px;
+}
+
+.analysis-empty-state-button:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
